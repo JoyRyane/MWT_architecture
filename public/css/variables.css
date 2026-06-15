@@ -1,0 +1,53 @@
+:root{
+    
+    --text-color: #000000;
+    --font-size: 30px;
+    --paragraph-text-align: justify;
+    --paragraph-font-weight: light;
+    --line-height: 2px;
+    --logo-length: 150px;
+    --footer-height: 130px;
+
+    /*Content*/
+    --content-display: flex;
+    --start-justify-content: flex-start;
+    --end-justify-content: flex-end;
+    --content-padding: 20px;
+    
+
+    /*Big title*/
+    --big-title-font-size: 70px;
+    --big-title-font-weight: bold;
+
+    /*Small horizontal line*/
+    --small-line-width: 50%;
+    --small-line-margin-top: 20px;
+
+    /*Big horizontal line*/
+    --big-line-width: 100%;
+    --big-line-margin: 30px;
+
+
+
+    /*left text*/
+    --left-text-max-width: 700px;
+
+    /**Detail text*/
+    --detail-text-max-width: 520px;
+    --detail-text-font-size: 17px;
+
+    /*Program*/
+    --program-margin-top: 40px;
+
+
+    /*two columns paragraph text*/
+    --2-columns-paragraph-text-max-width: 570px;
+
+    /*body*/
+    --body-margin: 120px;
+
+    /*Detail image*/
+    --detail-image-margin-top: 220px;
+    --detail-image-margin-bottom: 20px;
+    --detail-image-width: 100%;
+}
