@@ -131,11 +131,7 @@
             <img class="detail1" src="{{ asset('image/detail1.png') }}" alt="the logo" >
         </div> -->
             <div class="address">
-                <div class="hor_line"></div>
-                <div class="program">{{ __('messages.programme')}}</h2>
-                <p class="detail-text">{{ __($project['programme']) }}</p> 
-
-                <div class="hor_line"></div>
+                <!-- <div class="hor_line"></div> -->
                 <div class="program">{{ __('messages.lieu')}}</h2>
                 <p class="detail-text">{{ __($project['lieu']) }}</p> 
 
@@ -144,8 +140,16 @@
                 <p class="detail-text">{{ __($project['client']) }}</p> 
 
                 <div class="hor_line"></div>
+                <div class="program">{{ __('messages.programme')}}</h2>
+                <p class="detail-text">{{ __($project['programme']) }}</p> 
+
+                <div class="hor_line"></div>
                 <div class="program">{{ __('messages.superficie')}}</h2>
                 <p class="detail-text">{{ __($project['superficie']) }}</p> 
+
+                <div class="hor_line"></div>
+                <div class="program">{{ __('messages.date_de_livraison')}}</h2>
+                <p class="detail-text">{{ __($project['date_de_livraison']) }}</p> 
 
                 <div class="hor_line"></div>
                 <div class="program">{{ __('messages.team')}}</h2>
@@ -155,9 +159,9 @@
                 <div class="program">{{ __('messages.mission')}}</h2>
                 <p class="detail-text">{{ __($project['mission']) }}</p> 
 
-                <div class="hor_line"></div>
+                <!-- <div class="hor_line"></div>
                 <div class="program">{{ __('messages.statut')}}</h2>
-                <p class="detail-text">{{ __($project['statut']) }}</p> 
+                <p class="detail-text">{{ __($project['statut']) }}</p>  -->
             </div>
     </div>
     

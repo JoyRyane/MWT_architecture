@@ -14,10 +14,10 @@
         margin-top: var(--detail-image-margin-top);
     }
     .grid{
-        column-count: 3;
-        column-gap: 50px;
-        margin-top: 70px;
-        margin-bottom: 50px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 20px;
     }
     .grid-item{
         break-inside: avoid;
@@ -55,8 +55,7 @@
             margin-top: var(--detail-image-margin-top);
         }
         .image_title{
-            font-weight: var(--big-title-font-weight);
-            font-size: 20px;
+            font-size: 10px;
         }
         .welcome_content{
         margin-left: 20px;
@@ -77,8 +76,7 @@
             margin-top: var(--detail-image-margin-top);
         }
         .image_title{
-            font-weight: var(--big-title-font-weight);
-            font-size: 20px;
+            font-size: 10px;
         }
         .grid{
             column-count: 1;
@@ -100,7 +98,7 @@
                         <img src="{{ asset($image['src']) }}" alt="{{ __($image['alt']) }}">
                         <p class="image_title">{{ __($image['title']) }}</p>
                     </a>
-                </div>
+                </div>  
             @endforeach
         </div>
 
